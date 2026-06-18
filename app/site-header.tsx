@@ -1,6 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useId, useState } from "react";
+import { IconPhone } from "./icon-phone";
 
 type SiteHeaderProps = {
   brandName: string;
@@ -129,7 +130,8 @@ export function SiteHeader({ brandName, phoneHref, phoneLabel }: SiteHeaderProps
             className="site-header__cta"
             aria-label={`Обадете се на ${phoneLabel}`}
           >
-            Обади се
+            <IconPhone size={18} />
+            Обадете се
           </a>
         </div>
 

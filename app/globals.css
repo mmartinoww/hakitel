@@ -120,6 +120,7 @@ li {
   min-height: 50px;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   border-radius: 999px;
   padding: 0 26px;
   font-family: inherit;
@@ -358,6 +359,7 @@ li {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  gap: 8px;
   min-height: 42px;
   padding: 0 18px;
   border-radius: 999px;

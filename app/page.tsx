@@ -1,3 +1,4 @@
+import { IconPhone } from "./icon-phone";
 import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
 
@@ -192,6 +193,7 @@ export default function Home() {
                 href={business.phoneHref}
                 aria-label={`Обадете се на ${business.phone}`}
               >
+                <IconPhone />
                 Обадете се
               </a>
               <a className="button button--ghost" href="#services">
