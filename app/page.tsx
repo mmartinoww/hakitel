@@ -1,4 +1,5 @@
 import { IconPhone } from "./icon-phone";
+import { RevealOnScroll } from "./reveal-on-scroll";
 import { SiteFooter } from "./site-footer";
 import { SiteHeader } from "./site-header";
 
@@ -175,6 +176,11 @@ export default function Home() {
 
         {/* ── Hero ── colorful bg, phone mockup on right */}
         <section className="hero" aria-labelledby="hero-heading">
+          <div className="hero__particles" aria-hidden="true">
+            {Array.from({ length: 16 }).map((_, index) => (
+              <span className="hero__particle" key={index} />
+            ))}
+          </div>
           <div className="hero__container">
 
             {/* Left: content + CTA */}
@@ -198,6 +204,11 @@ export default function Home() {
               </a>
               <a className="button button--ghost" href="#services">
                 Вижте услугите
+                <span className="button__levitate" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                    <path d="M12 5v14M6 13l6 6 6-6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
               </a>
             </div>
             <dl className="trust-grid" aria-label="Предимства на ХакиТел">
@@ -397,6 +408,7 @@ export default function Home() {
       <SiteFooter business={business} mapEmbedSrc={mapEmbedSrc} />
 
       <JsonLd />
+      <RevealOnScroll />
     </>
   );
 }
